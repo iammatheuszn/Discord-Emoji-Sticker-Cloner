@@ -1,4 +1,4 @@
-# Cloner Emojis & Stickers
+# Discord Emoji & Sticker Cloner
 
 [![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-2ea44f)](LICENSE)
